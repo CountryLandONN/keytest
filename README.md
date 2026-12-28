@@ -11,7 +11,7 @@ A small bar that pops up over any screen so you can test your keyboard without o
 - Different text box types, like number, email, password and PIN
 - Shortcuts to your keyboard's settings and to switch keyboards
 - Light and dark mode
-- No permissions, so it can't save or send what you type
+- No permissions. It doesn't save what you type, and it can't go online
 
 ## Ways to open it
 
