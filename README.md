@@ -38,7 +38,6 @@ KeyTest is Apache 2.0.
 
 ## Credits
 
-- App idea and icon design by CountryLand
 - Inspired by SearchBar Ex by devhomc: https://play.google.com/store/apps/details?id=com.devhomc.search
 - Button icons from Google's Material Icons (Apache 2.0): https://github.com/google/material-design-icons
 - Made with help from Claude AI
