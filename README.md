@@ -31,3 +31,20 @@ The extra keys only work inside KeyTest.
 ## Requirements
 
 Android 6.0 or newer. The Quick Settings tile needs Android 7.0. Tested on Android 14 (Go Edition).
+
+## License
+
+KeyTest is Apache 2.0.
+
+## Credits
+
+- App idea and icon design by CountryLand
+- Inspired by SearchBar Ex by devhomc: https://play.google.com/store/apps/details?id=com.devhomc.search
+- Button icons from Google's Material Icons (Apache 2.0): https://github.com/google/material-design-icons
+- Made with help from Claude AI
+
+Not made by or connected to Google or devhomc.
+
+SHA256 (KeyTest-1.0.apk):
+
+ec8fd82680d42311bf413999e8320776b08ce1951d178cd5e2f39e13309075b5
