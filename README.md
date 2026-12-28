@@ -4,6 +4,8 @@ A small bar that pops up over any screen so you can test your keyboard without o
 
 **[Download the latest version](https://github.com/CountryLandONN/keytest/releases/latest)**
 
+Questions or feedback? Here's the [XDA thread](https://xdaforums.com/t/app-6-0-keytest-1-0-test-your-keyboard-anywhere-on-android.4815377/).
+
 ## Features
 
 - Pops up over whatever you're doing, with your keyboard already open
