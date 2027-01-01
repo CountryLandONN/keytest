@@ -46,8 +46,8 @@ KeyTest is Apache 2.0.
 
 Not made by or connected to Google or devhomc.
 
-SHA256 (KeyTest-1.0.apk):
+SHA256 (KeyTest-1.0.1.apk):
 
-ec8fd82680d42311bf413999e8320776b08ce1951d178cd5e2f39e13309075b5
+6e7ce9620d2133bcd31a118e8cd025b91a9c99da58bdf62f44832237fad64791
 
 ![KeyTest](IMG_9709.png)
